@@ -1,16 +1,6 @@
-import copy
-import json
-import queue
-import re
 import heapq
-import sys
-import uuid
-import sympy as sp
+
 import aoc_lube
-import collections
-import functools
-import math
-from aoc_lube import utils
 
 input = """57
 57
