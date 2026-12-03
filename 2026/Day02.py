@@ -43,6 +43,7 @@ def part2():
     for position in [0,5,4,3,2,1]:
         for _ in range(counts[position]):
             new_program.append(base[position])
+
     output = count(new_program)
     print(f"part 2 answer: {output}")
     return output
