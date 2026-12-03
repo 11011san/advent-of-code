@@ -1,6 +1,7 @@
 import heapq
 
 import aoc_lube
+from timing import timed
 
 input = """57
 57
@@ -39,6 +40,7 @@ def get_data():
             index[id] = 1
     return [(hits,id) for id, hits in index.items()]
 
+@timed
 def part1():
 
     q = get_data()
@@ -48,6 +50,7 @@ def part1():
     print(f"part 1 answer: {output}")
     return output
 
+@timed
 def part2():
 
     q = get_data()
@@ -56,7 +59,6 @@ def part2():
 
     print(f"part 2 answer: {output}")
     return output
-
 
 aoc_lube.submit(aoc_year,aoc_day,1,part1,True)
 aoc_lube.submit(aoc_year,aoc_day,2,part2,True)

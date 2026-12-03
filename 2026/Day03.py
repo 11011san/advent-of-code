@@ -1,15 +1,6 @@
-import copy
-import json
-import re
-import heapq
-import sys
-import uuid
-import sympy as sp
 import aoc_lube
-import collections
-import functools
-import math
-from aoc_lube import utils
+
+from timing import timed
 
 input = """..#....
 ....#..
@@ -28,6 +19,7 @@ def get_data():
 
     return map
 
+@timed
 def part1():
 
     map = get_data()
@@ -45,6 +37,7 @@ def part1():
     print(f"part 1 answer: {output}")
     return output
 
+@timed
 def part2():
 
     map = get_data()
@@ -75,7 +68,6 @@ def part2():
 
     print(f"part 2 answer: {output}")
     return output
-
 
 aoc_lube.submit(aoc_year,aoc_day,1,part1,True)
 aoc_lube.submit(aoc_year,aoc_day,2,part2,True)

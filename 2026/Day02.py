@@ -1,4 +1,5 @@
 import aoc_lube
+from timing import timed
 
 input = """roygbvroygbvroygbv""".splitlines()
 
@@ -23,6 +24,7 @@ def count(program):
                 break
     return steps
 
+@timed
 def part1():
 
     program = get_data()
@@ -31,6 +33,7 @@ def part1():
     print(f"part 1 answer: {output}")
     return output
 
+@timed
 def part2():
 
     program = get_data()
@@ -47,7 +50,6 @@ def part2():
     output = count(new_program)
     print(f"part 2 answer: {output}")
     return output
-
 
 aoc_lube.submit(aoc_year,aoc_day,1,part1,True)
 aoc_lube.submit(aoc_year,aoc_day,2,part2,True)

@@ -10,6 +10,7 @@ import collections
 import functools
 import math
 from aoc_lube import utils
+from timing import timed
 
 input = """3   4
 4   3
@@ -26,6 +27,7 @@ def get_data():
 
     return ""
 
+@timed
 def part1():
 
     temp = get_data()
@@ -38,6 +40,7 @@ def part1():
     print(f"part 1 answer: {output}")
     return output
 
+@timed
 def part2():
 
     temp = get_data()
