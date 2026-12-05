@@ -47,8 +47,6 @@ def apply_button(value, button):
 
 
 def combinations(buttons, depth, value ,found):
-    if value in found:
-        return
     found.add(value)
     if depth == 0:
         return
