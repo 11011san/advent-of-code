@@ -1,20 +1,10 @@
-import copy
-import json
 import re
-import heapq
-import sys
-import uuid
 from functools import cache
 
-import sympy as sp
 import aoc_lube
-import collections
-import functools
-import math
-
-from z3 import *
 from aoc_lube import utils
 from aoc_lube.utils import Vec2
+from z3 import *
 
 from timing import timed
 
@@ -211,8 +201,7 @@ def part2():
     output = f"{m[var['X_x']].as_long()},{m[var['X_y']].as_long()}"
     print(f"part 2 answer: {output}")
     return output
-part1()
-part2()
+
 aoc_lube.submit(aoc_year,aoc_day,1,part1,True)
 aoc_lube.submit(aoc_year,aoc_day,2,part2,True)
 
